@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Ruqyah Anywhere</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+
+  <body>
+    <!-- Mobile Menu Backdrop -->
+    <div class="mobile-menu-backdrop" id="mobileBackdrop"></div>
+
+    <!-- Navbar Start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">Ruqyah<span>Anywhere</span>.</a>
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart">
+          <i data-feather="shopping-cart"></i>
+          <span class="cart-badge">0</span>
+        </a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Hero Section Start -->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Anti Gangguan <span>Syaithon</span></h1>
+        <p>
+          Garam ruqyah berkualitas dengan berbagai varian rasa, memberikan
+          perlindungan dari gangguan sihir dan ain.
+        </p>
+        <a href="#menu" class="cta">Beli Sekarang</a>
+      </main>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- About Section Start -->
+    <section id="about" class="about">
+      <h2><span>Tentang</span> Kami</h2>
+      <div class="row">
+        <div class="about-img">
+          <img src="IMG/garam_ruqyah.png" alt="Tentang Kami" loading="lazy" />
+        </div>
+        <div class="content">
+          <h3>Kenapa Memilih Garam Kami</h3>
+          <p>
+            Garam Ruqyah Anywhere diproses dengan doa-doa ruqyah syar'iyyah
+            sesuai sunnah Nabi Muhammad ﷺ, menggunakan bahan-bahan alami
+            berkualitas tinggi.
+          </p>
+          <p>
+            Setiap butir garam kami telah dibacakan ayat-ayat ruqyah sehingga
+            memberikan manfaat spiritual dan kesehatan. Cocok untuk terapi
+            harian, mandi ruqyah, atau media terapi lainnya.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About Section End -->
+
+    <!-- Menu Section Start -->
+    <section id="menu" class="menu">
+      <h2><span>Menu</span> Kami</h2>
+      <p>
+        Pilihan varian garam ruqyah dengan berbagai manfaat dan rasa untuk
+        kebutuhan spiritual Anda.
+      </p>
+      <div class="row">
+        <div class="menu-card">
+          <img
+            src="IMG/menu/gr-original.jpeg"
+            alt="Original"
+            class="menu-card-img"
+            loading="lazy"
+          />
+          <h3 class="menu-card-title">- Original -</h3>
+          <p class="menu-card-price">IDR 50K</p>
+          <button
+            class="add-to-cart-btn"
+            data-product="Original"
+            data-price="50000"
+          >
+            + Keranjang
+          </button>
+        </div>
+        <div class="menu-card">
+          <img
+            src="IMG/menu/gr-coklat.jpeg"
+            alt="Chocolate"
+            class="menu-card-img"
+            loading="lazy"
+          />
+          <h3 class="menu-card-title">- Chocolate -</h3>
+          <p class="menu-card-price">IDR 55K</p>
+          <button
+            class="add-to-cart-btn"
+            data-product="Chocolate"
+            data-price="55000"
+          >
+            + Keranjang
+          </button>
+        </div>
+        <div class="menu-card">
+          <img
+            src="IMG/menu/gr-vanilla.jpeg"
+            alt="Vanilla"
+            class="menu-card-img"
+            loading="lazy"
+          />
+          <h3 class="menu-card-title">- Vanilla -</h3>
+          <p class="menu-card-price">IDR 55K</p>
+          <button
+            class="add-to-cart-btn"
+            data-product="Vanilla"
+            data-price="55000"
+          >
+            + Keranjang
+          </button>
+        </div>
+        <div class="menu-card">
+          <img
+            src="IMG/menu/gr-matcha.jpeg"
+            alt="Matcha"
+            class="menu-card-img"
+            loading="lazy"
+          />
+          <h3 class="menu-card-title">- Matcha -</h3>
+          <p class="menu-card-price">IDR 55K</p>
+          <button
+            class="add-to-cart-btn"
+            data-product="Matcha"
+            data-price="55000"
+          >
+            + Keranjang
+          </button>
+        </div>
+        <div class="menu-card">
+          <img
+            src="IMG/menu/gr-red-velvet.jpeg"
+            alt="Red Velvet"
+            class="menu-card-img"
+            loading="lazy"
+          />
+          <h3 class="menu-card-title">- Red Velvet -</h3>
+          <p class="menu-card-price">IDR 55K</p>
+          <button
+            class="add-to-cart-btn"
+            data-product="Red Velvet"
+            data-price="55000"
+          >
+            + Keranjang
+          </button>
+        </div>
+        <div class="menu-card">
+          <img
+            src="IMG/menu/gr-durian.png"
+            alt="Durian"
+            class="menu-card-img"
+            loading="lazy"
+          />
+          <h3 class="menu-card-title">- Durian -</h3>
+          <p class="menu-card-price">IDR 55K</p>
+          <button
+            class="add-to-cart-btn"
+            data-product="Durian"
+            data-price="55000"
+          >
+            + Keranjang
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Menu Section End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact" class="contact">
+      <h2><span>Kontak</span> Kami</h2>
+      <p>Hubungi kami untuk informasi lebih lanjut atau pemesanan custom.</p>
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31672.447102511454!2d113.4557551910898!3d-7.1195221445737!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd9d5d8689003a7%3A0xad332d320f9ecc9f!2sLarangan%20Badung%2C%20Palengaan%2C%20Pamekasan%20Regency%2C%20East%20Java!5e0!3m2!1sen!2sid!4v1764553851489!5m2!1sen!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="maps"
+          title="Lokasi Ruqyah Anywhere"
+        ></iframe>
+        <form action="" id="contactForm">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" placeholder="nama" id="nama" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="email" placeholder="email" id="email" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input type="tel" placeholder="no hp" id="phone" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="message-circle"></i>
+            <textarea placeholder="pesan" id="message" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+      </div>
+
+      <!-- WhatsApp Contact Section -->
+      <div class="whatsapp-contact">
+        <h4><i data-feather="message-circle"></i> Order via WhatsApp</h4>
+        <p>Pesan langsung via WhatsApp untuk respon cepat!</p>
+        <div class="whatsapp-number" id="whatsappNumber">Loading...</div>
+        <a href="#" class="whatsapp-btn" id="directWhatsApp">
+          <i data-feather="message-circle"></i> Chat Sekarang
+        </a>
+      </div>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Footer Start -->
+    <footer>
+      <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+        <a href="#" id="whatsappSocial"
+          ><i data-feather="message-circle"></i
+        ></a>
+      </div>
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="credit">
+        <p>
+          Created by
+          <a href="https://github.com/hasanfirdaus-ai">hasanfirdaus</a>. |
+          &copy; 2025
+        </p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle" title="Mode Gelap/Terang">
+      <i data-feather="moon"></i>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="#" class="whatsapp-float" id="whatsappFloat">
+      <i data-feather="message-circle"></i>
+    </a>
+
+    <!-- My Javascript -->
+    <script src="JS/script.js"></script>
+  </body>
+</html>
